@@ -1,9 +1,22 @@
-NDNS ENGINEERS WEBSITE — GITHUB PAGES DEPLOYMENT
+NDNS ENGINEERS WEBSITE — UPDATED WHITE THEME & RESPONSIVE PACKAGE
 
-Upload the CONTENTS of this extracted folder to the ROOT of your GitHub repository. Do not upload only this ZIP.
+Deployment
+1. Extract this ZIP.
+2. Upload the CONTENTS of the extracted folder to the ROOT of the existing GitHub Pages repository.
+3. Keep the assets/ folder beside index.html and the other HTML pages.
+4. Commit and push the changes. GitHub Pages does not extract ZIP files.
+5. Do not change DNS settings or the existing CNAME file.
 
-Required root items include index.html, about.html, services.html, projects.html, contact.html, assets/, favicon files, CNAME, robots.txt, sitemap.xml and llms.txt.
+What changed
+- Added the supplied NDNS Engineers logo to the header on all five pages.
+- Prepared a white-background header logo variant from the supplied artwork so its original dark/gold lettering remains legible on the new white site.
+- Updated the five pages to a white background with dark readable text and retained the gold accent styling.
+- Improved responsive layout and mobile navigation, spacing, grids, images, forms, tables and footer.
+- Kept the existing page content, SEO metadata, structured data, links, and CNAME.
+- Kept the two supplied founder portraits and existing favicon assets in assets/.
 
-Keep the existing CNAME unchanged. Do not change DNS records as part of this upload.
+Important asset note
+The supplied ZIP contains the two founder portraits (Dushyant and Sumanth) and favicon artwork. It does not contain a separate set of project/gallery photographs. No project images have been invented or substituted.
 
-Founder image assets are in assets/: Sumanth (black shirt) and Dushyant (purple shirt). WebP is used where supported; the original PNG is the fallback.
+Manual deployment check
+After pushing, open https://ndnsengineers.com/ and test on a phone as well as desktop. A local ZIP validation cannot confirm that GitHub Pages has deployed the files or that the live DNS/CDN cache has refreshed.
