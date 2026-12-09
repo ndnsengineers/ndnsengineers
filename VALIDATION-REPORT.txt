@@ -1,23 +1,28 @@
-NDNS ENGINEERS — VALIDATION REPORT
-Package validation: 9 December 2026
+NDNS ENGINEERS — REVISION VALIDATION REPORT
 
-COMPLETED
-- Retained the five existing static pages: Home, About, Services, Projects and Contact.
-- Preserved the existing black-and-gold styling, font imports, navigation, animations and page content, with concise homepage service summaries linking to the detailed Services page.
-- Kept the Services page's nine detailed service sections and existing visible FAQ content.
-- Added the exact supplied founder portraits to Home and About. The black-shirt image is assigned to Er. D. Sumanth Nagaraj; the purple-shirt image is assigned to Er. Dushyant Nagaraj.
-- Kept Sumanth's 8-year experience biography and Dushyant's existing biography and M.Tech (CAD Structures, VTU) qualification. Only the displayed name spelling was aligned to the names supplied in the brief.
-- Added descriptive image alt text, intrinsic width/height attributes, responsive CSS cropping and lazy loading. PNG originals are included. Lossless WebP copies are used by the pages; decoded WebP pixels were checked against the PNG originals and are pixel-identical.
-- Generated favicon.ico and PNG favicons at 16x16, 32x32, 48x48 and 180x180 from the supplied official artwork. All five pages reference the ICO, PNG sizes and Apple touch icon. The original supplied artwork is retained in assets/.
-- Preserved CNAME exactly as ndnsengineers.com.
-- Checked unique page titles, meta descriptions and canonical URLs; robots.txt and sitemap.xml; and llms.txt presence. Sitemap XML parses and lists all five canonical pages.
-- Parsed all JSON-LD blocks successfully. WebSite, WebPage and BreadcrumbList graph data is present across the pages; the Services page retains its Service ItemList; FAQPage markup remains on pages with visible FAQs (Home, Services and Contact).
-- Checked local asset/link paths, in-page fragment targets, duplicate IDs, image alt text and image dimensions. No broken local references or duplicate IDs were found.
+Changes made:
+- Removed the homepage Portfolio / Selected Projects section.
+- Reordered homepage sections so Services is immediately followed by Meet the Engineers Behind NDNS.
+- Added distinct, visible, page-specific FAQs to Home, About, Services, Projects and Contact.
+- Moved FAQs before the footer on every page.
+- Standardised the footer structure and responsive styling across all five pages.
+- Added FAQPage JSON-LD matching the visible FAQ content on each page.
+- Kept Organization, WebSite, WebPage, BreadcrumbList and Service structured data already present in the package.
+- Kept founder photos as supplied; generated smaller WebP derivatives and retained PNG fallbacks.
+- Used relative ./assets/ paths for founder images.
+- Preserved CNAME, favicon files, robots.txt, sitemap.xml and llms.txt.
 
-MANUAL CHECKS STILL REQUIRED AFTER DEPLOYMENT
-- Preview all five pages in current desktop and mobile browsers, especially image crops, navigation menu interactions, animations and form/booking integrations.
-- Confirm external services, email/telephone links, embedded booking tools and any third-party scripts work from the deployed GitHub Pages domain.
-- Run live Lighthouse/PageSpeed and accessibility checks after deployment; this offline package review cannot measure real-world network performance, Core Web Vitals or third-party response times.
-- Validate deployed structured data with Google's Rich Results Test and Schema.org Validator. Search engines decide whether to index pages or show rich results.
+Deployment note:
+GitHub Pages does not extract ZIP files. Extract this archive locally and upload all files and folders inside it to the repository root. In particular, the assets/ directory must be present alongside index.html or founder photos will return 404.
 
-NO SEARCH-RANKING OR INDEXING GUARANTEE IS MADE. DNS and GitHub Pages settings were not changed.
+Checks performed offline:
+- Five HTML pages exist.
+- Every page has one visible FAQ section before the footer.
+- Every page has a page-specific FAQ schema matching visible FAQ content.
+- Homepage contains no Portfolio or Selected Projects section.
+- Homepage section order is Services, Team.
+- Founder image files and favicon files exist.
+- Image paths resolve within the archive.
+- CNAME retained.
+
+Not claimed as completed: live browser testing, Lighthouse measurements, external rich-results validation, or verification of DNS / GitHub Pages deployment.
