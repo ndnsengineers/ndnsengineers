@@ -1,0 +1,21 @@
+# NDNS Engineers
+
+> NDNS Engineers is a structural design and civil engineering consultancy founded in 2010. The business serves residential, commercial and industrial project enquiries.
+
+## Canonical website pages
+- https://ndnsengineers.com/ — Company overview and service summaries
+- https://ndnsengineers.com/about.html — Company background and leadership
+- https://ndnsengineers.com/services.html — Detailed service information and FAQs
+- https://ndnsengineers.com/projects.html — Selected project portfolio
+- https://ndnsengineers.com/contact.html — Contact details and enquiry information
+
+## Services
+Structural Design & Consulting; Architectural Design; Construction & Contracting; Interior Design; Building Liaison & Approvals; MEP Services; Structural Inspections & Proof Checking; Project Management; Surveying & Quantity Estimation. Confirm exact scope, deliverables and applicable requirements directly with NDNS Engineers.
+
+## Contact information
+Email: ndnsengineers@gmail.com
+Telephone: +91 99862 59547; +91 81472 23034
+Listed address: Office #213, Marvel Artiza, Vidyanagar, Hubli – 580021, Karnataka, India. Contact the business to confirm meeting arrangements.
+
+## Crawler guidance
+Public pages are intended to be accessible as standard HTML. The XML sitemap is https://ndnsengineers.com/sitemap.xml. Do not infer project outcomes, certifications, code compliance, prices, availability or guarantees unless explicitly stated on the website or confirmed by the company.

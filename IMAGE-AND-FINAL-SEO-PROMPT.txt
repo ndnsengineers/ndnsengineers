@@ -1,0 +1,28 @@
+PROMPT FOR THE OTHER CHATGPT ACCOUNT
+
+I am updating the existing NDNS Engineers website hosted on GitHub Pages at https://ndnsengineers.com/. I am attaching the latest website ZIP, the official favicon image, and two founder photographs. Please work from the attached ZIP as the source of truth and return one complete, tested replacement ZIP. Do not redesign the website or remove existing page content. Preserve the black-and-gold visual identity, typography, navigation style, responsive layout, original project content, existing contact details, and all five pages.
+
+IMAGE PLACEMENT
+1. Use the uploaded black-shirt portrait for Er. D. Sumanth Nagaraj.
+2. Use the uploaded purple-shirt portrait for Er. Dushyant Nagaraj.
+3. Use the exact supplied photographs; do not generate, retouch, substitute, or alter either person's face. Crop consistently and professionally, retain image quality, and use descriptive filenames such as sumanth-nagaraj.jpg and dushyant-nagaraj.jpg.
+4. Show both portraits on the Home page and About page, with accessible alt text and responsive image dimensions.
+5. Use the uploaded official favicon artwork as the site favicon. Create appropriate favicon files (favicon.ico and/or PNG sizes 16x16, 32x32, 48x48, and Apple touch icon 180x180) from the supplied image without changing the logo design. Update favicon links on every page. Keep the original image as an asset too.
+
+CONTENT
+- Keep five pages: index.html, about.html, services.html, projects.html, contact.html.
+- Homepage service descriptions should be concise summaries linking to the relevant detailed service section/page. Dedicated Services page should explain each service in useful depth: scope, typical activities, coordination, deliverables (only where supported), project applications, limitations and a clear enquiry CTA. Do not invent credentials, clients, project metrics, certifications, guarantees, engineering approvals or technical claims.
+- Keep Sumanth's biography professional and state 8 years of experience as supplied by the website owner. Match the tone and quality of Dushyant's bio without inventing qualifications.
+- Keep FAQ answers visible in normal HTML. Improve the questions to address real buyer intent about structural design, RCC/steel, project types, inspections, proof checking, approvals, project management, enquiry requirements, location and contact. Avoid keyword stuffing and do not promise rankings.
+
+TECHNICAL SEO / AI CRAWLABILITY
+- Keep unique descriptive title and meta description, canonical URL, index/follow directives, Open Graph and Twitter metadata on every page.
+- Keep all important text in server-delivered/static HTML; do not hide primary content behind JavaScript. Ensure internal links are crawlable standard anchors.
+- Keep robots.txt allowing public crawling and referencing https://ndnsengineers.com/sitemap.xml. Keep sitemap.xml accurate and include all canonical public pages. Keep llms.txt accurate as a supplementary discovery file, not as a replacement for HTML, robots.txt or sitemap.xml.
+- Validate JSON-LD syntax and use truthful Schema.org types only: Organization, WebSite, WebPage, BreadcrumbList, Service/ItemList where appropriate, and FAQPage only for FAQs visibly present on that same page. Do not add fake ratings, reviews, aggregateRating, awards, sameAs profiles, addresses or staff credentials.
+- Check that every page has working navigation, no broken asset paths, no duplicate IDs, correct canonical URLs, accessible heading hierarchy, descriptive image alt text, mobile responsiveness and no accidental noindex.
+- Keep CNAME unchanged so the custom domain remains connected. Do not change DNS or GitHub Pages settings.
+- Provide a short README explaining exactly which files replace/add in the repository and how to test before committing.
+
+DELIVERABLE
+Return a single ZIP containing the complete repository-ready site and all image/favicon assets. Also provide a concise validation report listing what was checked and anything that still needs manual confirmation. Do not claim the site is live or guaranteed to rank.
