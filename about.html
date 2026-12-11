@@ -334,76 +334,13 @@
     *,*::before,*::after { scroll-behavior:auto !important; animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
   }
  
-
-  /* Brand identity and responsive refinements */
-  body { background:#fff !important; color:#202124; }
-  nav#navbar { background:rgba(255,255,255,.97) !important; box-shadow:0 2px 14px rgba(0,0,0,.055); }
-  .nav-logo { display:flex; align-items:center; gap:10px; text-decoration:none; color:#123b68; min-width:0; }
-  .nav-logo .brand-mark { display:block; width:58px; height:58px; object-fit:contain; flex:0 0 auto; }
-  .nav-logo .brand-name { color:#123b68; font-family:'DM Sans',sans-serif; font-size:1.08rem; font-weight:700; letter-spacing:-.3px; white-space:nowrap; }
-  .nav-logo .brand-name span { color:#123b68; }
-  .footer-logo { display:flex; align-items:center; gap:10px; }
-  .footer-logo img { width:48px; height:48px; object-fit:contain; flex:0 0 auto; }
-  .footer-wordmark { color:#123b68; font-family:'DM Sans',sans-serif; font-size:1.2rem; font-weight:700; }
-  .footer-wordmark span { color:#123b68; }
-  nav#navbar { padding-left:clamp(16px,5%,64px); padding-right:clamp(16px,5%,64px); }
-  .nav-links { align-items:center; }
-  .nav-links a { white-space:nowrap; }
-  .hamburger { padding:10px; }
-  img, svg, video, iframe { max-width:100%; }
-  .hero-content, .about-grid > *, .team-grid > *, .why-grid > *, .contact-grid > * { min-width:0; }
-  input, textarea, select, button { max-width:100%; }
-  @media (max-width:960px) {
-    .nav-logo .brand-mark { width:52px; height:52px; }
-    .nav-logo .brand-name { font-size:1rem; }
-    .nav-links.open { top:70px; background:#fff !important; }
-    .nav-links.open a { color:#202124 !important; padding:10px 0; }
-    .nav-links.open .nav-cta { padding:10px 16px !important; }
-    #hero { grid-template-columns:minmax(0,1fr); }
-    .hero-content { width:100%; }
-    .hero-visual { width:100%; min-width:0; }
-    .hero-visual-inner { width:min(100%,520px); }
-    .about-grid,.team-grid,.why-grid,.contact-grid { grid-template-columns:minmax(0,1fr) !important; }
-    .service-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
-    .projects-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
-    .faq-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
-  }
-  @media (max-width:600px) {
-    nav#navbar { height:64px; min-height:64px; padding:0 14px; }
-    .nav-logo { gap:7px; }
-    .nav-logo .brand-mark { width:43px; height:43px; }
-    .nav-logo .brand-name { font-size:.9rem; }
-    .nav-links.open { top:64px; padding:12px 20px 18px; }
-    #hero { min-height:0; padding:94px 5% 42px; gap:1.5rem; }
-    .hero-title { font-size:clamp(1.85rem,8.5vw,2.65rem); line-height:1.12; letter-spacing:-.5px; }
-    .hero-sub { font-size:.96rem; line-height:1.7; }
-    .hero-actions { display:grid; grid-template-columns:1fr; gap:12px; }
-    .hero-actions a { width:100%; text-align:center; }
-    .hero-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
-    .stat-num { font-size:clamp(1.45rem,7vw,2rem); }
-    .stat-label { font-size:.58rem; letter-spacing:.4px; line-height:1.35; }
-    .hero-visual { display:none !important; }
-    .projects-grid,.service-grid,.faq-grid { grid-template-columns:minmax(0,1fr) !important; }
-    .footer-inner { align-items:center; gap:1.25rem; }
-    .footer-logo { justify-content:center; }
-    .footer-links { gap:12px 18px; }
-    .footer-copy { line-height:1.6; }
-    .cta-banner { gap:1.25rem; padding:2rem 1.25rem; }
-    .cta-banner-actions { display:grid; grid-template-columns:1fr; }
-    .cta-banner-actions a { width:100%; }
-    .form-row { grid-template-columns:minmax(0,1fr) !important; }
-    .contact-grid { gap:1.5rem !important; }
-    .whatsapp-float { z-index:120; }
-    section,.faq-section { scroll-margin-top:72px; }
-  }
-
-  </style><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ndnsengineers.com/#website","url":"https://ndnsengineers.com/","name":"NDNS Engineers","inLanguage":"en-IN"},{"@type":"Organization","@id":"https://ndnsengineers.com/#organization","name":"NDNS Engineers","url":"https://ndnsengineers.com/","email":"ndnsengineers@gmail.com","telephone":["+91 99862 59547","+91 81472 23034"],"foundingDate":"2010","address":{"@type":"PostalAddress","streetAddress":"Office #213, Marvel Artiza, Vidyanagar","addressLocality":"Hubli","postalCode":"580021","addressRegion":"Karnataka","addressCountry":"IN"}},{"@type":"WebPage","@id":"https://ndnsengineers.com/about.html#webpage","url":"https://ndnsengineers.com/about.html","name":"About NDNS Engineers | Structural Engineering Team","isPartOf":{"@id":"https://ndnsengineers.com/#website"},"about":{"@id":"https://ndnsengineers.com/#organization"},"inLanguage":"en-IN"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ndnsengineers.com/"},{"@type":"ListItem","position":2,"name":"About","item":"https://ndnsengineers.com/about.html"}]}]}</script><link rel="icon" href="/favicon.ico" sizes="any"/>
-<link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png"/>
-<link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png"/>
-<link rel="icon" href="/favicon-48x48.png" sizes="48x48" type="image/png"/>
-<link rel="apple-touch-icon" href="/favicon-180x180.png" sizes="180x180"/>
-<meta name="theme-color" content="#ffffff"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Who leads the engineering work at NDNS Engineers?","acceptedAnswer":{"@type":"Answer","text":"The team profiles identify Er. Dushyant Nagaraj as Founder and Principal Structural Engineer and Er. D. Sumanth Nagaraj as Structural Engineer."}},{"@type":"Question","name":"What is Er. Dushyant Nagaraj’s stated qualification?","acceptedAnswer":{"@type":"Answer","text":"His profile lists M.Tech (CAD Structures, VTU) and describes his civil and structural engineering experience, including work involving multistorey apartments, industrial structures, retaining walls, water tanks and swimming pools."}},{"@type":"Question","name":"How much professional experience does Er. D. Sumanth Nagaraj have?","acceptedAnswer":{"@type":"Answer","text":"His profile states 8 years of professional experience in structural engineering and project coordination, including field inspections, design coordination and site supervision."}},{"@type":"Question","name":"How are the founders’ roles different?","acceptedAnswer":{"@type":"Answer","text":"Dushyant’s profile describes the Founder and Principal Structural Engineer role. Sumanth’s profile highlights field inspections, coordination with drafting and surveying teams, site supervision and engineering execution."}}]}</script></head><body><nav id="navbar"><a class="nav-logo" href="index.html" aria-label="NDNS Engineers home"><img class="brand-mark" src="./assets/ndns-brand-mark.png" alt="NDNS Engineers NE logo" width="74" height="74"/><span class="brand-name">NDNS<span> Engineers</span></span></a><ul class="nav-links" id="navLinks"><li><a href="index.html">Home</a></li><li><a aria-current="page" href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="projects.html">Projects</a></li><li><a class="nav-cta" href="contact.html">Contact</a></li></ul><div class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div></nav><section id="hero" style="min-height:55vh;grid-template-columns:1fr;padding-top:140px"><div class="hero-grid-bg"></div><div class="hero-content fade-up"><div class="hero-tag">About NDNS Engineers</div><h1 class="hero-title">Engineering Excellence Since 2010</h1><p class="hero-sub">A structural design and civil engineering consultancy delivering functional, economical and innovative solutions for residential, commercial and industrial projects.</p></div></section><section id="about">
+</style><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ndnsengineers.com/#website","url":"https://ndnsengineers.com/","name":"NDNS Engineers","inLanguage":"en-IN"},{"@type":"Organization","@id":"https://ndnsengineers.com/#organization","name":"NDNS Engineers","url":"https://ndnsengineers.com/","email":"ndnsengineers@gmail.com","telephone":["+91 99862 59547","+91 81472 23034"],"foundingDate":"2010","address":{"@type":"PostalAddress","streetAddress":"Office #213, Marvel Artiza, Vidyanagar","addressLocality":"Hubli","postalCode":"580021","addressRegion":"Karnataka","addressCountry":"IN"}},{"@type":"WebPage","@id":"https://ndnsengineers.com/about.html#webpage","url":"https://ndnsengineers.com/about.html","name":"About NDNS Engineers | Structural Engineering Team","isPartOf":{"@id":"https://ndnsengineers.com/#website"},"about":{"@id":"https://ndnsengineers.com/#organization"},"inLanguage":"en-IN"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ndnsengineers.com/"},{"@type":"ListItem","position":2,"name":"About","item":"https://ndnsengineers.com/about.html"}]}]}</script><link href="/favicon.ico" rel="icon" sizes="any"/>
+<link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-48x48.png" rel="icon" sizes="48x48" type="image/png"/>
+<link href="/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180"/>
+<meta content="#111111" name="theme-color"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Who leads the engineering work at NDNS Engineers?","acceptedAnswer":{"@type":"Answer","text":"The team profiles identify Er. Dushyant Nagaraj as Founder and Principal Structural Engineer and Er. D. Sumanth Nagaraj as Structural Engineer."}},{"@type":"Question","name":"What is Er. Dushyant Nagaraj’s stated qualification?","acceptedAnswer":{"@type":"Answer","text":"His profile lists M.Tech (CAD Structures, VTU) and describes his civil and structural engineering experience, including work involving multistorey apartments, industrial structures, retaining walls, water tanks and swimming pools."}},{"@type":"Question","name":"How much professional experience does Er. D. Sumanth Nagaraj have?","acceptedAnswer":{"@type":"Answer","text":"His profile states 8 years of professional experience in structural engineering and project coordination, including field inspections, design coordination and site supervision."}},{"@type":"Question","name":"How are the founders’ roles different?","acceptedAnswer":{"@type":"Answer","text":"Dushyant’s profile describes the Founder and Principal Structural Engineer role. Sumanth’s profile highlights field inspections, coordination with drafting and surveying teams, site supervision and engineering execution."}}]}</script></head><body><nav id="navbar"><a class="nav-logo" href="index.html" aria-label="NDNS Engineers home"><img src="./assets/ndns-header-logo.png" alt="NDNS Engineers — Structural Design &amp; Consultants" width="252" height="78"/></a><ul class="nav-links" id="navLinks"><li><a href="index.html">Home</a></li><li><a aria-current="page" href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="projects.html">Projects</a></li><li><a class="nav-cta" href="contact.html">Contact</a></li></ul><div class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div></nav><section id="hero" style="min-height:55vh;grid-template-columns:1fr;padding-top:140px"><div class="hero-grid-bg"></div><div class="hero-content fade-up"><div class="hero-tag">About NDNS Engineers</div><h1 class="hero-title">Engineering Excellence Since 2010</h1><p class="hero-sub">A structural design and civil engineering consultancy delivering functional, economical and innovative solutions for residential, commercial and industrial projects.</p></div></section><section id="about">
 <div class="section-label">Who We Are</div>
 <h2 class="section-title">Engineering Excellence<br/>Since 2010</h2>
 <div class="gold-line"></div>
@@ -466,7 +403,7 @@
 <div class="why-stat featured"><span class="why-stat-num">1,15,000 sq.ft</span><span class="why-stat-text">Largest Single Project Supervised</span></div>
 </div>
 </div>
-</section><section class="faq-section" id="frequently-asked-questions"><div class="section-label">Helpful Information</div><h2 class="section-title">Frequently Asked Questions</h2><div class="gold-line"></div><p class="section-sub">Learn more about the engineers, their roles and the experience described in their profiles.</p><div class="faq-grid"><details class="faq-item"><summary>Who leads the engineering work at NDNS Engineers?</summary><div class="faq-answer"><p>The team profiles identify Er. Dushyant Nagaraj as Founder and Principal Structural Engineer and Er. D. Sumanth Nagaraj as Structural Engineer.</p></div></details><details class="faq-item"><summary>What is Er. Dushyant Nagaraj’s stated qualification?</summary><div class="faq-answer"><p>His profile lists M.Tech (CAD Structures, VTU) and describes his civil and structural engineering experience, including work involving multistorey apartments, industrial structures, retaining walls, water tanks and swimming pools.</p></div></details><details class="faq-item"><summary>How much professional experience does Er. D. Sumanth Nagaraj have?</summary><div class="faq-answer"><p>His profile states 8 years of professional experience in structural engineering and project coordination, including field inspections, design coordination and site supervision.</p></div></details><details class="faq-item"><summary>How are the founders’ roles different?</summary><div class="faq-answer"><p>Dushyant’s profile describes the Founder and Principal Structural Engineer role. Sumanth’s profile highlights field inspections, coordination with drafting and surveying teams, site supervision and engineering execution.</p></div></details></div></section><footer><div class="footer-inner"><div class="footer-brand"><div class="footer-logo"><img src="./assets/ndns-brand-mark.png" alt="NDNS Engineers NE logo" width="54" height="54"/><span class="footer-wordmark">NDNS<span>Engineers</span></span></div><div class="footer-tagline">Structural Design &amp; Consultants · Est. 2010</div><div class="footer-address">Office #213, Marvel Artiza, Vidyanagar, Hubli – 580021, Karnataka, India</div></div><nav aria-label="Footer navigation" class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a><a href="mailto:ndnsengineers@gmail.com">ndnsengineers@gmail.com</a></nav><div class="footer-copy">© 2026 NDNS Engineers. All rights reserved. <span>GSTIN: 29ANSPN6989Q1ZA</span></div></div></footer><a class="whatsapp-float" href="https://wa.me/919986259547?text=Hello%20NDNS%20Engineers%2C%20I%20would%20like%20to%20discuss%20a%20structural%20project." target="_blank" title="WhatsApp Us">💬</a><script>
+</section><section class="faq-section" id="frequently-asked-questions"><div class="section-label">Helpful Information</div><h2 class="section-title">Frequently Asked Questions</h2><div class="gold-line"></div><p class="section-sub">Learn more about the engineers, their roles and the experience described in their profiles.</p><div class="faq-grid"><details class="faq-item"><summary>Who leads the engineering work at NDNS Engineers?</summary><div class="faq-answer"><p>The team profiles identify Er. Dushyant Nagaraj as Founder and Principal Structural Engineer and Er. D. Sumanth Nagaraj as Structural Engineer.</p></div></details><details class="faq-item"><summary>What is Er. Dushyant Nagaraj’s stated qualification?</summary><div class="faq-answer"><p>His profile lists M.Tech (CAD Structures, VTU) and describes his civil and structural engineering experience, including work involving multistorey apartments, industrial structures, retaining walls, water tanks and swimming pools.</p></div></details><details class="faq-item"><summary>How much professional experience does Er. D. Sumanth Nagaraj have?</summary><div class="faq-answer"><p>His profile states 8 years of professional experience in structural engineering and project coordination, including field inspections, design coordination and site supervision.</p></div></details><details class="faq-item"><summary>How are the founders’ roles different?</summary><div class="faq-answer"><p>Dushyant’s profile describes the Founder and Principal Structural Engineer role. Sumanth’s profile highlights field inspections, coordination with drafting and surveying teams, site supervision and engineering execution.</p></div></details></div></section><footer><div class="footer-inner"><div class="footer-brand"><div class="footer-logo">NDNS<span>Engineers</span></div><div class="footer-tagline">Structural Design &amp; Consultants · Est. 2010</div><div class="footer-address">Office #213, Marvel Artiza, Vidyanagar, Hubli – 580021, Karnataka, India</div></div><nav aria-label="Footer navigation" class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a><a href="mailto:ndnsengineers@gmail.com">ndnsengineers@gmail.com</a></nav><div class="footer-copy">© 2026 NDNS Engineers. All rights reserved. <span>GSTIN: 29ANSPN6989Q1ZA</span></div></div></footer><a class="whatsapp-float" href="https://wa.me/919986259547?text=Hello%20NDNS%20Engineers%2C%20I%20would%20like%20to%20discuss%20a%20structural%20project." target="_blank" title="WhatsApp Us">💬</a><script>
   function toggleMenu() { document.getElementById('navLinks').classList.toggle('open'); }
   document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open')));
  
