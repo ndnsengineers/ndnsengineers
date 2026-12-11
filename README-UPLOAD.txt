@@ -20,3 +20,10 @@ The supplied ZIP contains the two founder portraits (Dushyant and Sumanth) and f
 
 Manual deployment check
 After pushing, open https://ndnsengineers.com/ and test on a phone as well as desktop. A local ZIP validation cannot confirm that GitHub Pages has deployed the files or that the live DNS/CDN cache has refreshed.
+
+
+LATEST UPDATE
+- Upload the contents of this ZIP to the website root, preserving the assets/ folder.
+- The supplied NE logo is now used in the site header, footer and favicon artwork.
+- After deployment, clear any CDN/browser cache if the old logo remains visible.
+- Google Search may take time to refresh its cached favicon; ensure /favicon.ico and /favicon-32x32.png are publicly accessible after deployment.

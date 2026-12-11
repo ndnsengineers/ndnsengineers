@@ -1,30 +1,31 @@
 NDNS ENGINEERS — UPDATE VALIDATION REPORT
 
 Completed
-- All five pages retained: index.html, about.html, services.html, projects.html, contact.html.
-- Supplied logo added to the header on all five pages.
-- White page background and dark text styling applied while retaining gold accents.
-- Responsive CSS refinements added to all five pages, including mobile navigation, grids, images, forms, tables and footer.
-- Founder portraits retained on Home and About with descriptive alt text.
-- Relative image paths checked against files in assets/.
-- Existing favicon files, CNAME, robots.txt, sitemap.xml and llms.txt retained.
-- Existing SEO metadata and visible FAQ sections retained.
-- Existing page text and page-specific content retained; only header markup and presentation styles were adjusted.
+- Retained all five pages: index.html, about.html, services.html, projects.html and contact.html.
+- Replaced browser/SERP favicon artwork with the user-supplied blue NE logo.
+- Regenerated favicon.ico and PNG variants at 16x16, 32x32, 48x48 and 180x180.
+- Added the supplied NE mark to the header on all five pages, paired with the NDNS Engineers wordmark.
+- Added the same supplied mark to the footer on all five pages.
+- Kept the white page styling and improved header contrast, spacing and mobile/tablet layout.
+- Added responsive refinements for navigation, hero content, grids, forms, footer, tables and touch-sized controls.
+- Preserved page-specific content, SEO metadata, schema markup, existing navigation, scripts and other site assets.
+- Kept the CNAME, robots.txt, sitemap.xml and llms.txt files.
 
-Asset inventory
-- Founder photographs: assets/dushyant-nagaraj.png/.webp and assets/sumanth-nagaraj.png/.webp.
-- Original favicon artwork and favicon size variants retained.
-- New header logo: assets/ndns-header-logo.png.
-- No separate project/gallery photographs were present in the supplied ZIP, so none were added.
+Content repetition review
+- No exact repeated long text blocks were found within index.html, about.html, projects.html or contact.html.
+- The services page repeats one generic process paragraph in nine service entries. This appears to be shared explanatory copy; it was left unchanged to avoid silently changing the meaning or scope of individual services.
+- Five long paragraphs are shared between Home and About. They are repeated across separate pages, not duplicated within a page; retained as potentially intentional summaries.
 
 Offline checks
-- Five HTML pages present.
-- Header logo reference exists on all five pages.
-- All local image references resolve to files in the ZIP.
-- Mobile media-query rules present on all five pages.
-- Mobile menu toggle script remains present on all five pages.
-- CNAME unchanged.
+- All five HTML pages parse successfully.
+- One primary header navigation and one footer are present on each page.
+- All local image and favicon references resolve inside the ZIP.
+- CSS brace counts are balanced on all five pages.
+- Responsive media-query rules are present on all five pages.
+- CNAME and core SEO/configuration files retained.
 
 Not verified
 - Live deployment after upload.
-- Actual device/browser rendering, Lighthouse scores, external rich-results validation, DNS or GitHub Pages configuration.
+- Actual rendering on physical devices or all browser engines.
+- Google SERP refresh timing; search engines control when cached favicon previews update.
+- Lighthouse scores, external rich-results validation, DNS or hosting configuration.
