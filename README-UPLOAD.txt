@@ -1,22 +1,21 @@
-NDNS ENGINEERS WEBSITE — UPDATED WHITE THEME & RESPONSIVE PACKAGE
+NDNS ENGINEERS WEBSITE — UPDATED RESPONSIVE PACKAGE
 
 Deployment
 1. Extract this ZIP.
-2. Upload the CONTENTS of the extracted folder to the ROOT of the existing GitHub Pages repository.
+2. Upload the contents of the extracted folder to the ROOT of the existing GitHub Pages repository.
 3. Keep the assets/ folder beside index.html and the other HTML pages.
 4. Commit and push the changes. GitHub Pages does not extract ZIP files.
-5. Do not change DNS settings or the existing CNAME file.
+5. Keep the existing CNAME and DNS/GitHub Pages settings unchanged.
 
-What changed
-- Added the supplied NDNS Engineers logo to the header on all five pages.
-- Prepared a white-background header logo variant from the supplied artwork so its original dark/gold lettering remains legible on the new white site.
-- Updated the five pages to a white background with dark readable text and retained the gold accent styling.
-- Improved responsive layout and mobile navigation, spacing, grids, images, forms, tables and footer.
-- Kept the existing page content, SEO metadata, structured data, links, and CNAME.
-- Kept the two supplied founder portraits and existing favicon assets in assets/.
+Updated
+- Reworked the shared header on all five pages: brand and tagline left, four primary links centred, separate Contact Us CTA right.
+- Preserved the mobile hamburger menu and improved its responsive breakpoint.
+- Replaced both founder portraits with the exact photographs supplied for this update: black shirt for Er. D. Sumanth Nagaraj; purple shirt for Er. Dushyant Nagaraj.
+- Applied matching circular founder portrait frames on Home and About.
+- Removed the repeated “Engineering Excellence Since 2010” heading from the Who We Are section (the first occurrence remains in the page hero).
+- Removed the complete Service 05 — Building Liaison & Approvals section from services.html. Remaining visible service labels are sequential.
+- Corrected contrast styling for service sections and their cards.
+- Regenerated favicon.ico and PNG sizes from the supplied official favicon artwork.
 
-Important asset note
-The supplied ZIP contains the two founder portraits (Dushyant and Sumanth) and favicon artwork. It does not contain a separate set of project/gallery photographs. No project images have been invented or substituted.
-
-Manual deployment check
-After pushing, open https://ndnsengineers.com/ and test on a phone as well as desktop. A local ZIP validation cannot confirm that GitHub Pages has deployed the files or that the live DNS/CDN cache has refreshed.
+Testing
+This package has been checked offline for HTML page presence, local asset references, duplicate IDs, navigation targets, favicon files, founder portrait references, and removal of Service 05. Live deployment, browser/device rendering, DNS, and Lighthouse scores require manual testing after upload.
