@@ -39,7 +39,7 @@ body.pg-open { overflow:hidden; }
 .pg-close { font-size:1.8rem!important;line-height:1; }
 .pg-count { color:#50545a;font-size:.83rem;min-width:42px;text-align:center;white-space:nowrap; }
 .pg-expand { min-height:44px;padding:6px 12px;margin-left:auto; }
-.pg-thumbs { display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin-top:12px; }
+.pg-thumbs { display:grid;grid-template-columns:repeat(var(--pg-thumb-count,5),minmax(0,1fr));gap:7px;margin-top:12px; }
 .pg-thumb { padding:3px;min-width:0;position:relative;overflow:hidden; }
 .pg-thumb-frame { aspect-ratio:4/3;display:block;overflow:hidden;background:#f0eeea; }
 .pg-thumb-frame img { width:100%;height:100%;object-fit:contain;display:block; }
