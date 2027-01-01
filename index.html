@@ -24,7 +24,7 @@
   body { font-family: 'DM Sans', sans-serif; background: var(--black); color: var(--white); overflow-x: hidden; }
  
   /* NAVBAR */
-  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 0 5%; height: 70px; background: rgba(17,17,17,0.97); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(212,160,23,0.2); transition: height 0.3s; }
+  nav:where(#navbar) { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 0 5%; height: 70px; background: rgba(17,17,17,0.97); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(212,160,23,0.2); transition: height 0.3s; }
   .nav-logo { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; }
   .nav-logo span { color: var(--gold); }
   .nav-links { display: flex; gap: 2rem; list-style: none; }
@@ -290,7 +290,7 @@
 
   /* WHITE THEME + RESPONSIVE FINISH */
   body { background:#fff !important; color:#202124 !important; }
-  nav { background:rgba(255,255,255,.97) !important; box-shadow:0 2px 14px rgba(20,20,20,.06); }
+  nav:where(#navbar) { background:rgba(255,255,255,.97) !important; box-shadow:0 2px 14px rgba(20,20,20,.06); }
   .nav-logo { display:flex; align-items:center; flex:0 0 auto; text-decoration:none; line-height:0; }
   .nav-logo img { display:block; width:210px; max-width: min(42vw, 252px); height:auto; object-fit:contain; }
   .nav-links a { color:#303238 !important; }
@@ -314,7 +314,7 @@
   input,textarea,select { color:#202124 !important; background:#fff !important; }
   input::placeholder,textarea::placeholder { color:#777 !important; }
   @media (max-width:960px) {
-    nav { min-height:70px; }
+    nav:where(#navbar) { min-height:70px; }
     .nav-logo img { width:190px; max-width:62vw; }
     .nav-links.open { top:70px; }
     #hero { min-height:auto; padding-top:112px; }
@@ -323,7 +323,7 @@
     .projects-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
   }
   @media (max-width:600px) {
-    nav { padding:0 4%; }
+    nav:where(#navbar) { padding:0 4%; }
     .nav-logo img { width:174px; max-width:60vw; }
     section,.faq-section { padding:3.5rem 5%; }
     #hero { padding:108px 5% 48px; gap:2rem; }
