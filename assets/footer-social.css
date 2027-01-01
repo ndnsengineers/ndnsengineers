@@ -77,3 +77,25 @@ footer .social-icon--instagram::after {
 @media (prefers-reduced-motion: reduce) {
   footer .footer-socials a { transition: none; }
 }
+
+/* Google Business Profile map link */
+footer .social-icon--google::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  box-sizing: border-box;
+  border: 1.7px solid currentColor;
+  border-radius: 50% 50% 50% 0;
+  transform: translateY(-1px) rotate(-45deg);
+}
+footer .social-icon--google::after {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 6px;
+  width: 5px;
+  height: 5px;
+  box-sizing: border-box;
+  border: 1.4px solid currentColor;
+  border-radius: 50%;
+}
