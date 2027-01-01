@@ -1,27 +1,24 @@
-/* Doha design references — shared case cards and optional, reduced-motion-aware gallery transitions. */
-#doha-projects .doha-case-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:1.6rem}
-.doha-case-card{display:flex;flex-direction:column;position:relative;min-width:0;background:#fff;border:1px solid #e6e1d6;border-radius:6px;overflow:hidden;box-shadow:0 6px 22px #24242408}
+/* Doha — original structural design excerpts. */
+#doha-projects .doha-case-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin-top:1.6rem}
+.doha-case-card{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);position:relative;min-width:0;background:#fff;border:1px solid #e6e1d6;border-radius:6px;overflow:hidden;box-shadow:0 6px 22px #24242408}
 .doha-case-card:hover{border-color:#bd983c}
-.doha-case-visual{position:relative;overflow:hidden;background:#f1eee7;aspect-ratio:16/9}
-.doha-case-visual img{width:100%;height:100%;object-fit:cover;display:block}
+.doha-case-visual{position:relative;overflow:hidden;background:#fff;aspect-ratio:16/9;border-right:1px solid #e6e1d6}
+.doha-case-visual img{width:100%;height:100%;object-fit:contain;display:block;padding:12px 16px 36px;box-sizing:border-box}
 .doha-visual-label{position:absolute;bottom:10px;left:10px;max-width:calc(100% - 20px);background:#fffefb;color:#3f3524;font-size:.72rem;padding:.32rem .55rem;line-height:1.3;border:1px solid #e7d9b7;border-radius:3px}
-.doha-case-body{padding:clamp(16px,2.5vw,24px);display:flex;flex:1;flex-direction:column;gap:.65rem}
+.doha-case-body{padding:clamp(16px,2.5vw,28px);display:flex;flex:1;flex-direction:column;justify-content:center;gap:.65rem}
 .doha-case-meta{color:#765706;font-size:.8rem;font-weight:600;line-height:1.4}
-.doha-case-card h3{font:700 clamp(1.2rem,2vw,1.45rem)/1.3 "Playfair Display",Georgia,serif;color:#202124;margin:0}
-.doha-case-body p:not(.doha-case-meta){font-size:.94rem;line-height:1.6;margin-bottom:.3rem}
-.doha-case-body .project-gallery-open{margin-top:auto;min-height:44px}
+.doha-case-card h3{font:700 clamp(1.2rem,2vw,1.65rem)/1.3 "Playfair Display",Georgia,serif;color:#202124;margin:0}
+.doha-case-body .project-gallery-open{margin-top:1rem;min-height:44px}
 .doha-case-card:focus-within{outline:2px solid #956c0b;outline-offset:3px}
-.doha-notice{font-size:.83rem;color:#666054;margin-top:1.1rem}
-#projects .doha-portfolio-card .project-gallery-cover{background:#f1eee7}
+.doha-notice{font-size:.83rem;color:#666054;margin-top:1rem}
+#projects .doha-portfolio-card .project-gallery-cover{background:#fff}
+#projects .doha-design-cover img{object-fit:contain;padding:12px 12px 32px;box-sizing:border-box;transform:none;animation:none;transition:none}
 #projects .doha-portfolio-card .project-img-label{max-width:calc(100% - 1.6rem);line-height:1.35}
-.doha-gallery-dialog .pg-image{background:#f5f0e8}
-.doha-gallery-dialog .pg-thumb-frame{aspect-ratio:16/9}
+.doha-gallery-dialog .pg-content{grid-template-columns:minmax(0,1fr)}
+.doha-gallery-dialog .pg-image{background:#fff;padding:12px;box-sizing:border-box}
+.doha-gallery-dialog .pg-image img,.doha-case-visual img{animation:none;transition:none;transform:none}
+.doha-gallery-dialog .pg-slide figcaption{min-height:0}
+.doha-gallery-dialog .pg-thumbs{grid-template-columns:repeat(2,minmax(0,112px))}
+.doha-gallery-dialog .pg-thumb-frame{aspect-ratio:16/9;background:#fff}
 #doha-projects,#projects .doha-portfolio-card{scroll-margin-top:145px}
-@media(max-width:720px){#doha-projects .doha-case-grid{grid-template-columns:minmax(0,1fr)}}
-@media(prefers-reduced-motion:no-preference){
- .doha-case-visual img,#projects .doha-concept-cover img{transition:transform .6s ease}
- .doha-case-card:hover .doha-case-visual img,#projects .doha-portfolio-card:hover .doha-concept-cover img{transform:scale(1.035)}
- .doha-gallery-dialog .pg-slide:not([hidden]) img{animation:doha-reveal .5s ease both}
- @keyframes doha-reveal{from{opacity:.45;transform:scale(.985)}to{opacity:1;transform:scale(1)}}
-}
-@media(prefers-reduced-motion:reduce){.doha-case-visual img,.doha-gallery-dialog img{animation:none!important;transition:none!important}}
+@media(max-width:720px){.doha-case-card{grid-template-columns:minmax(0,1fr)}.doha-case-visual{border-right:0;border-bottom:1px solid #e6e1d6}}
