@@ -12,7 +12,7 @@ Updated
 - Preserved the mobile hamburger menu and improved its responsive breakpoint.
 - Replaced both founder portraits with the exact photographs supplied for this update: black shirt for Er. D. Sumanth Nagaraj; purple shirt for Er. Dushyant Nagaraj.
 - Applied matching circular founder portrait frames on Home and About.
-- Removed the repeated “Engineering Excellence Since 2010” heading from the Who We Are section (the first occurrence remains in the page hero).
+- Removed the repeated “Engineering Excellence” heading from the Who We Are section (the first occurrence remains in the page hero).
 - Removed the complete Service 05 — Building Liaison & Approvals section from services.html. Remaining visible service labels are sequential.
 - Corrected contrast styling for service sections and their cards.
 - Regenerated favicon.ico and PNG sizes from the supplied official favicon artwork.

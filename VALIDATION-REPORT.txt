@@ -5,7 +5,7 @@ Completed
 - Shared header updated on all five pages with logo/tagline, centred Home/About/Services/Projects navigation, separate Contact Us CTA, and mobile hamburger.
 - Supplied founder photographs used as-is: black-shirt portrait assigned to Er. D. Sumanth Nagaraj; purple-shirt portrait assigned to Er. Dushyant Nagaraj.
 - Circular portrait styling applied on Home and About with equal sizing, cover crop, centred face positioning and gold border.
-- Duplicate “Engineering Excellence Since 2010” occurrence under Who We Are removed; hero occurrence retained.
+- Duplicate “Engineering Excellence” occurrence under Who We Are removed; hero occurrence retained.
 - Entire Service 05 — Building Liaison & Approvals section removed.
 - Service page section contrast and service-card text colours explicitly corrected.
 - Favicon variants regenerated from supplied official favicon artwork.
