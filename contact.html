@@ -674,7 +674,15 @@
 #navbar .nav-cta {display:inline-flex!important;visibility:visible!important;opacity:1!important;justify-self:end;background:#D4A017!important;color:#202124!important;margin:0!important;}
 #navbar .hamburger {display:none!important;}
 #frequently-asked-questions {scroll-margin-top:150px;}
-@media(max-width:900px){#navbar {grid-template-columns:minmax(0,1fr) auto;min-height:0!important;gap:8px;padding:12px 4%!important;}#navbar .nav-logo{grid-row:1;grid-column:1;}#navbar .nav-cta{grid-row:1;grid-column:2;}#navbar .nav-links{grid-row:2;grid-column:1/-1;justify-content:space-between;width:100%!important;gap:4px;}#navbar .nav-links a{font-size:clamp(.65rem,2.5vw,.82rem);padding:8px 2px!important;}}
+@media(max-width:900px){
+  #navbar {grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;min-height:0!important;gap:8px;padding:12px 4%!important;}
+  #navbar .nav-logo {grid-row:1;grid-column:1;}
+  #navbar .nav-cta {grid-row:1;grid-column:2;}
+  #navbar .nav-menu-toggle {display:none!important;}
+  #navbar .nav-links {grid-row:2;grid-column:1/-1;justify-content:space-between;align-items:center!important;width:100%!important;gap:4px!important;background:transparent!important;border:0!important;box-shadow:none!important;}
+  #navbar .nav-links li {flex:1 1 0;min-width:0;width:auto;padding:0!important;}
+  #navbar .nav-links a {display:flex;justify-content:center;width:100%;min-height:40px;font-size:clamp(.65rem,2.5vw,.82rem)!important;letter-spacing:.15px;padding:8px 2px!important;}
+}
 </style>
 <link rel="stylesheet" href="assets/footer-social.css">
 </head><body><nav id="navbar" aria-label="Main navigation">
@@ -682,7 +690,6 @@
 <ul class="nav-links" id="navLinks"><li><a  href="/">Home</a></li><li><a  href="about.html">About</a></li><li><a  href="services.html">Services</a></li><li><a  href="projects.html">Projects</a></li></ul>
 <a class="nav-cta nav-contact" aria-current="page" href="contact.html">Contact Us</a>
 
-<button class="nav-menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="navLinks" aria-expanded="false"><span></span><span></span><span></span></button>
 </nav><section id="hero" style="min-height:55vh;grid-template-columns:1fr;padding-top:140px"><div class="hero-grid-bg"></div><div class="hero-content fade-up"><div class="hero-tag">Contact NDNS Engineers</div><h1 class="hero-title">Start Your Project With Us Today</h1><p class="hero-sub">Tell us about your structural design, building approval or turnkey construction requirements. Our team will help you identify the next steps.</p></div></section><section id="contact">
 <div class="section-label">Get In Touch</div>
 <h2 class="section-title">Start Your Project<br/>With Us Today</h2>
@@ -732,28 +739,5 @@
   }, { threshold: 0.1 });
   document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
 </script>
-<script>
-(function () {
-  const menu = document.getElementById('navLinks');
-  const toggle = document.querySelector('#navbar .nav-menu-toggle');
-  if (!menu || !toggle) return;
-  function setMenu(open) {
-    menu.classList.toggle('open', open);
-    toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
-  }
-  toggle.addEventListener('click', function () {
-    setMenu(toggle.getAttribute('aria-expanded') !== 'true');
-  });
-  menu.addEventListener('click', function (event) {
-    if (event.target.closest('a')) setMenu(false);
-  });
-  document.addEventListener('keydown', function (event) {
-    if (event.key === 'Escape') { setMenu(false); toggle.focus(); }
-  });
-  window.addEventListener('resize', function () {
-    if (window.innerWidth > 850) setMenu(false);
-  });
-})();
-</script>
+
 </body></html>
