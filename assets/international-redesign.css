@@ -300,3 +300,31 @@
 @media (min-width: 1200px) {
   .consultancy-redesign .process-step h3 { min-height: 4.05em; }
 }
+
+/* Compact market directory: region links and readable, wrapping country names. */
+.consultancy-redesign .market-directory li {
+  display:grid; grid-template-columns:minmax(0,1fr); align-items:baseline;
+  gap:.1rem .8rem; padding:.7rem .8rem;
+}
+.consultancy-redesign .market-directory li > a {
+  min-height:44px; padding:.3rem 0; width:fit-content;
+  color:var(--on-gold); gap:.55rem; text-decoration:underline;
+}
+.consultancy-redesign .market-directory p {
+  font-size:.91rem; line-height:1.65; max-width:none;
+}
+.consultancy-redesign .market-directory .market-heading {
+  font-size:.95rem; font-weight:600; color:var(--ink);
+}
+.consultancy-redesign .market-country-links {
+  display:flex; flex-wrap:wrap; align-items:center; column-gap:1.4rem;
+}
+.consultancy-redesign .market-country-links a {
+  min-height:44px; color:var(--on-gold); padding:.4rem 0; font-weight:600;
+}
+@media(min-width:760px){
+ .consultancy-redesign .market-directory li {
+   grid-template-columns:minmax(185px,1fr) minmax(0,3fr);
+   padding:.75rem 1rem;
+ }
+}

@@ -92,27 +92,27 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="assets/navigation.css">
-<link rel="stylesheet" href="assets/international-redesign.css">
+<link rel="stylesheet" href="assets/navigation.css?v=20270102-2">
+<script src="assets/navigation.js" defer></script>
+<link rel="stylesheet" href="assets/international-redesign.css?v=20270102-2">
 </head>
 <body class="consultancy-redesign">
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <nav id="navbar" aria-label="Main navigation">
 <a class="nav-logo" href="/" aria-label="NDNS Engineers home"><span class="nav-wordmark">NDNS<span>Engineers</span></span><span class="nav-brand-tagline">Structural Design &amp; Consultants · Est. 2014</span></a>
-<ul class="nav-links" id="navLinks"><li><a href="/">Home</a></li><li><a  href="about.html">About</a></li><li><a  href="services.html">Services</a></li><li><a  href="projects.html">Projects</a></li><li><a aria-current="page" href="international.html">International Consultancy</a></li></ul>
+<ul class="nav-links" id="navLinks"><li><a href="/">Home</a></li><li><a  href="about.html">About</a></li><li><a  href="services.html">Services</a></li><li><a  href="projects.html">Projects</a></li><li class="nav-region-parent"><a class="nav-region-link" aria-current="page" href="international.html">International Consultancy</a><details class="nav-region-disclosure"><summary aria-label="International Consultancy regional pages"><span class="nav-region-chevron" aria-hidden="true"></span></summary><ul class="nav-region-list"><li><a href="middle-east.html">Middle East &amp; GCC</a></li><li><a href="europe.html">Europe &amp; United Kingdom</a></li><li><a href="north-america.html">United States &amp; Canada</a></li><li><a href="asia-pacific.html">Asia-Pacific &amp; Australia</a></li></ul></details></li></ul>
 <a class="nav-cta nav-contact" href="contact.html">Contact Us</a>
 
 </nav>
 <main id="main-content" tabindex="-1">
-  <div class="container">
-    <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">International Consultancy</span></nav>
-  </div>
+  <nav class="site-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><span aria-current="page">International Consultancy</span></li></ol></nav>
+
   <header class="intl-hero" aria-labelledby="page-title">
     <div class="container">
       <p class="eyebrow">Established 2014 · Hubli, India</p>
       <h1 id="page-title">Structural design for international projects</h1>
       <p>From our India office, we provide RCC, steel and façade-support design, coordinated with your project team.</p>
-      <div class="actions"><a class="primary" href="contact.html">Send Your Drawings</a></div>
+      <div class="actions"><a class="primary" href="contact.html">Enquire About Your Project</a></div>
     </div>
   </header>
   <section class="intl-section process-section" id="section-1" aria-labelledby="process">
@@ -194,10 +194,17 @@
   <section class="intl-section region-section" id="section-3" aria-labelledby="regions-title">
     <div class="container">
       <h2 id="regions-title">Where we work</h2>
-      <ul class="region-rows" role="list">
-        <li class="region-primary"><a href="middle-east.html">Middle East &amp; GCC <span aria-hidden="true">→</span></a></li>
-        <li><a href="europe.html">Europe &amp; UK</a><a href="north-america.html">US &amp; Canada</a><a href="asia-pacific.html">Asia-Pacific</a></li>
-        <li id="section-4"><a href="services.html">India</a><a href="contact.html" aria-label="Nepal — project enquiry">Nepal</a><a href="contact.html" aria-label="Kenya — project enquiry">Kenya</a></li>
+      <p>We welcome project enquiries from the following markets.</p>
+      <ul class="region-rows market-directory" role="list">
+        <li class="region-primary"><a href="middle-east.html">Middle East &amp; GCC <span aria-hidden="true">→</span></a><p>Saudi Arabia, United Arab Emirates, Qatar, Oman, Kuwait, Bahrain</p></li>
+        <li><a href="europe.html">Europe &amp; UK <span aria-hidden="true">→</span></a><p>United Kingdom, Germany, France, Netherlands, Poland, Ireland, Spain, Portugal</p></li>
+        <li><a href="north-america.html">US &amp; Canada <span aria-hidden="true">→</span></a><p>United States, Canada</p></li>
+        <li><a href="asia-pacific.html">Asia-Pacific <span aria-hidden="true">→</span></a><p>Australia, Singapore, Malaysia</p></li>
+        <li id="section-4"><span class="market-heading">Other markets</span> <div class="market-country-links">
+          <a href="services.html">India</a>
+          <a href="contact.html" aria-label="Nepal — project enquiry">Nepal</a>
+          <a href="contact.html" aria-label="Kenya — project enquiry">Kenya</a>
+        </div></li>
       </ul>
       <p class="region-note">Local codes, registration and approvals are confirmed for each project.</p>
     </div>
@@ -231,7 +238,7 @@
       <h2 id="contact-title">Tell us about your project</h2>
       <p>Share your available drawings, project location, building type and design stage so we can discuss the right engineering scope.</p>
     </div>
-    <div class="actions"><a class="primary" href="contact.html">Send Your Drawings</a></div>
+    <div class="actions"><a class="primary" href="contact.html">Enquire About Your Project</a></div>
   </div>
 </section>
 </main>
