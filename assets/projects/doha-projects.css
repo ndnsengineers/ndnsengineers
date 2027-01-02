@@ -13,3 +13,12 @@
 #projects .doha-portfolio-card .project-loc{font-size:.85rem;color:#805e09;line-height:1.5;margin:0}
 #projects .doha-portfolio-card .project-desc{font-size:.92rem;line-height:1.7;color:#50545a;margin:0}
 #doha-projects,#projects .doha-portfolio-card{scroll-margin-top:145px}
+
+/* Portfolio experience card: restrained editorial typography and relevant internal link. */
+#projects .doha-portfolio-card .project-body{gap:.8rem;justify-content:center;padding:clamp(22px,2.8vw,32px)}
+#projects .doha-portfolio-card .project-name{font-size:clamp(1.45rem,2.2vw,1.85rem);line-height:1.2;letter-spacing:-.015em}
+#projects .doha-case-scope{margin:0;color:#202124;font-size:.95rem;font-weight:600;line-height:1.5}
+#projects .doha-portfolio-link{display:flex;align-items:center;justify-content:space-between;gap:.65rem;padding-top:1rem;margin-top:.45rem;border-top:1px solid #e6e1d6;color:#805e09;font-size:.86rem;font-weight:600;line-height:1.5;text-decoration:none}
+#projects .doha-portfolio-link:hover{text-decoration:underline;text-underline-offset:3px}
+#projects .doha-portfolio-link:focus-visible{outline:2px solid #946c0c;outline-offset:4px}
+#projects .doha-portfolio-link span{flex-shrink:0;font-size:1.1rem}
