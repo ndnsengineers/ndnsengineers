@@ -24,3 +24,85 @@
  #navbar .nav-links a{font-size:.61rem!important;letter-spacing:0!important}
  #navbar .nav-links{gap:2px!important}
 }
+
+
+/* Regional destinations: native disclosure, with a separate clickable parent link. */
+#navbar .nav-links > .nav-region-parent {
+  display:flex!important; position:relative; align-items:center!important;
+  justify-content:center; gap:0; flex:0 0 auto!important;
+}
+#navbar .nav-region-link { flex:0 1 auto; width:auto!important; }
+#navbar .nav-region-disclosure {
+  display:block; position:static; flex:0 0 auto; padding:0!important;
+  margin:0; border:0!important; background:transparent!important; box-shadow:none!important;
+}
+#navbar .nav-region-disclosure > summary {
+  display:grid; place-items:center; list-style:none; padding:0!important;
+  cursor:pointer; min-height:44px; min-width:44px; color:#303238;
+  border-radius:4px; background:transparent;
+}
+#navbar .nav-region-disclosure > summary::-webkit-details-marker { display:none; }
+#navbar .nav-region-disclosure > summary::marker { content:""; }
+#navbar .nav-region-disclosure > summary:focus-visible {
+  outline:2px solid #916b0b; outline-offset:2px;
+}
+#navbar .nav-region-disclosure > summary:hover,
+#navbar .nav-region-disclosure[open] > summary { background:#f7f3e8; color:#805e09; }
+#navbar .nav-region-chevron {
+  display:block; width:8px; height:8px; border-right:2px solid currentColor;
+  border-bottom:2px solid currentColor; transform:rotate(45deg) translateY(-2px);
+}
+#navbar .nav-region-disclosure[open] .nav-region-chevron {
+  transform:rotate(225deg) translate(-1px,-1px);
+}
+#navbar .nav-region-list {
+  position:absolute; z-index:1200; right:0; top:100%;
+  width:272px; max-width:calc(100vw - 32px); list-style:none;
+  margin:0!important; padding:6px!important; background:#fff!important;
+  border:1px solid #e6e1d6; border-radius:4px; box-shadow:0 10px 24px #2021241a;
+}
+#navbar .nav-region-disclosure:not([open]) > .nav-region-list {display:none!important;}
+#navbar .nav-region-disclosure[open] > .nav-region-list {display:grid!important;}
+#navbar .nav-region-list li {display:block!important;}
+#navbar .nav-region-list a {
+  display:flex!important; width:100%!important; min-height:44px!important;
+  align-items:center!important; justify-content:flex-start!important; text-align:left!important;
+  text-transform:none!important; white-space:normal!important; padding:9px 12px!important;
+  line-height:1.45!important; font-size:.9rem!important; font-weight:500!important;
+  letter-spacing:0!important; border-radius:3px; box-sizing:border-box;
+}
+#navbar .nav-region-list a:hover, #navbar .nav-region-list a[aria-current=page] {
+  background:#f8f4e9; color:#805e09!important;
+}
+#navbar .nav-region-list a:focus-visible {outline-offset:-2px;}
+/* Breadcrumbs sit outside the sticky header; they are never part of the dropdown. */
+.site-breadcrumbs {
+  position:relative!important; display:block!important; inset:auto!important;
+  height:auto!important; min-height:0!important; width:100%;
+  padding:.65rem 0!important; background:#faf9f6!important; color:#555b61;
+  border-bottom:1px solid #e6e1d6; box-shadow:none!important;
+  font:500 .83rem/1.6 "DM Sans",Arial,sans-serif;
+}
+.site-breadcrumbs ol {
+  display:flex; align-items:center; flex-wrap:wrap; gap:.2rem .5rem;
+  margin:0 auto; padding:0; list-style:none;
+  width:calc(100% - clamp(32px,9vw,112px)); max-width:1160px;
+}
+.site-breadcrumbs li {display:inline-flex; align-items:center; gap:.5rem; min-width:0;}
+.site-breadcrumbs li + li::before {content:"/"; color:#836d3d; font-weight:400;}
+.site-breadcrumbs a {
+  color:#805e09!important; text-decoration:underline; text-underline-offset:3px;
+}
+.site-breadcrumbs a:focus-visible {outline:2px solid #916b0b; outline-offset:3px;}
+.site-breadcrumbs [aria-current=page] {color:#303238; font-weight:600; overflow-wrap:anywhere;}
+.site-breadcrumbs + #hero {padding-top:clamp(2.5rem,6vw,5rem)!important;}
+html {scroll-padding-top:145px;}
+#frequently-asked-questions {scroll-margin-top:0!important;}
+@media(max-width:600px){
+ #navbar .nav-links{grid-template-columns:repeat(4,minmax(0,1fr))!important; row-gap:2px!important;}
+ #navbar .nav-links > .nav-region-parent{grid-column:1/-1!important;gap:2px;}
+ #navbar .nav-region-link{font-size:.8rem!important; min-height:44px!important; padding:8px 4px!important;}
+ #navbar .nav-region-list{left:0;right:0;width:100%;max-width:100%;}
+ #navbar .nav-region-list a{font-size:.9rem!important;}
+ html{scroll-padding-top:180px;}
+}
