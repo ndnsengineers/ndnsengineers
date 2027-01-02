@@ -66,6 +66,11 @@
   .float-top { top: -18px; right: -8px; animation: floatY 4s ease-in-out infinite; }
   .float-bottom { bottom: 24px; left: -18px; animation: floatY2 5s ease-in-out infinite; }
   .float-mid { top: 42%; right: -28px; animation: floatY3 3.5s ease-in-out infinite; }
+  /* KGF portfolio link; keep the original frame diagram and floating cards. */
+  .hero-visual { padding-bottom: 84px; }
+  .hero-float-card.float-kgf { top: calc(100% + 6px); right: 0; width: max-content; max-width: 100%; display: block; text-decoration: none; animation: floatY2 5s ease-in-out infinite; }
+  .hero-float-card.float-kgf:hover, .hero-float-card.float-kgf:focus-visible { border-color: var(--gold); }
+  .hero-float-card.float-kgf:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
   @keyframes floatY { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
   @keyframes floatY2 { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
   @keyframes floatY3 { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
@@ -822,6 +827,11 @@
 <div class="float-name">Doha Metro, Qatar</div>
 <div class="float-text">IMAR Project</div>
 </div>
+<a class="hero-float-card float-kgf" href="projects.html#kgf-commercial" aria-label="View KGF Commercial Complex and Parking Lot project">
+<div class="float-text">Commercial Project</div>
+<div class="float-name">KGF Commercial Complex</div>
+<div class="float-text">Structural Design · Karnataka</div>
+</a>
 </div>
 </div>
 </section><section id="services">
