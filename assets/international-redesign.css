@@ -328,3 +328,41 @@
    padding:.75rem 1rem;
  }
 }
+
+/* Gulf consultancy: factual experience sits alongside the project-focused introduction. */
+.consultancy-redesign .gulf-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 4rem);
+  align-items: center;
+}
+.consultancy-redesign .gulf-hero h1 {
+  max-width: 21ch;
+  font-size: clamp(2.15rem, 4.3vw, 3.95rem);
+}
+.consultancy-redesign .gulf-experience {
+  min-width: 0;
+  padding: clamp(1.4rem, 3vw, 2.4rem);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--gold);
+}
+.consultancy-redesign .gulf-experience .eyebrow { margin-bottom: .8rem; }
+.consultancy-redesign .gulf-experience h2 {
+  font-size: clamp(1.65rem, 3vw, 2.4rem);
+  margin-bottom: .7rem;
+  line-height: 1.2;
+}
+.consultancy-redesign .gulf-experience h2::after { content: none; }
+.consultancy-redesign .gulf-experience p { font-size: 1rem; line-height: 1.65; }
+.consultancy-redesign .gulf-experience p.eyebrow { font-size: .77rem; }
+.consultancy-redesign .gulf-experience .gulf-experience-note {
+  margin-top: 1.15rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  font-size: .85rem;
+}
+.consultancy-redesign .gulf-market-band { padding-block: clamp(1.8rem, 3vw, 2.8rem); }
+@media (min-width: 900px) {
+  .consultancy-redesign .gulf-hero-grid { grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); }
+}
