@@ -1,0 +1,265 @@
+/* NDNS Engineers — International and GCC consultancy pages only.
+   Extends the existing brand, navigation and footer CSS; no global overrides. */
+.consultancy-redesign .skip-link {
+  position: absolute;
+  z-index: 1000;
+  left: 1rem;
+  top: .75rem;
+  transform: translateY(-200%);
+  background: var(--paper);
+  color: var(--ink);
+  padding: .7rem 1rem;
+  border: 2px solid var(--on-gold);
+  border-radius: 3px;
+  font-weight: 700;
+}
+.consultancy-redesign .skip-link:focus { transform: translateY(0); }
+
+.consultancy-redesign .intl-hero {
+  background: var(--wash);
+  padding: clamp(2.8rem, 6vw, 5.2rem) 0;
+}
+.consultancy-redesign .intl-hero h1 {
+  max-width: 18ch;
+  font-size: clamp(2.25rem, 5.7vw, 4.45rem);
+  line-height: 1.13;
+}
+.consultancy-redesign .intl-hero .eyebrow { font-size: .77rem; }
+.consultancy-redesign .intl-hero p:not(.eyebrow) { max-width: 65ch; }
+.consultancy-redesign .intl-section {
+  background: var(--paper);
+  padding: clamp(2.6rem, 5.3vw, 4.7rem) 0;
+}
+.consultancy-redesign .design-section,
+.consultancy-redesign .responsibility-section,
+.consultancy-redesign .market-section,
+.consultancy-redesign .faq-section {
+  background: var(--wash);
+}
+.consultancy-redesign .intl-section h2 { max-width: 32ch; }
+.consultancy-redesign .intl-section h2::after { margin: .9rem 0 1.1rem; }
+
+/* Connected five-step timeline. The DOM order is also the reading order. */
+.consultancy-redesign .design-process {
+  --marker-size: 46px;
+  --path-gap: 1.45rem;
+  display: grid;
+  list-style: none;
+  padding: 0;
+  margin: 1.8rem 0 0;
+  gap: 0;
+}
+.consultancy-redesign .process-step {
+  min-width: 0;
+  position: relative;
+  padding: 0 0 1.6rem calc(var(--marker-size) + var(--path-gap));
+}
+.consultancy-redesign .process-step:last-child { padding-bottom: 0; }
+.consultancy-redesign .process-step:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--marker-size) / 2 - 1px);
+  top: calc(var(--marker-size) / 2);
+  width: 2px;
+  height: 100%;
+  background: #dcbf79;
+}
+.consultancy-redesign .process-number {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: var(--marker-size);
+  height: var(--marker-size);
+  display: grid;
+  place-items: center;
+  border: 1px solid #dcbf79;
+  border-radius: 50%;
+  background: #f8eed3;
+  color: #684b05;
+  font-weight: 700;
+  font-size: 1.08rem;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.consultancy-redesign .process-step h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: .12rem 0 .5rem;
+}
+.consultancy-redesign .process-step p { font-size: .96rem; line-height: 1.62; }
+@media (min-width: 960px) {
+  .consultancy-redesign .design-process {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: var(--path-gap);
+    margin-top: 2.2rem;
+  }
+  .consultancy-redesign .process-step {
+    padding: calc(var(--marker-size) + 1rem) 0 0;
+  }
+  .consultancy-redesign .process-step:last-child { padding-bottom: 0; }
+  .consultancy-redesign .process-step:not(:last-child)::before {
+    width: calc(100% + var(--path-gap));
+    height: 2px;
+    left: calc(var(--marker-size) / 2);
+    top: calc(var(--marker-size) / 2 - 1px);
+  }
+  .consultancy-redesign .process-step h3 { min-height: 2.7em; }
+}
+
+.consultancy-redesign .card-grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+.consultancy-redesign .intl-card {
+  border-top: 3px solid #dcbf79;
+  padding: clamp(1.25rem, 2.4vw, 1.7rem);
+  box-shadow: none;
+}
+.consultancy-redesign .intl-card h3 { font-size: 1.15rem; }
+.consultancy-redesign .intl-card p { line-height: 1.65; }
+@media (min-width: 760px) {
+  .consultancy-redesign .card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.consultancy-redesign .technical-review {
+  margin-top: 1.5rem;
+  padding: 1.25rem 0 0;
+  border-top: 1px solid var(--line);
+}
+.consultancy-redesign .technical-review h3 { margin-bottom: .35rem; }
+.consultancy-redesign .technical-review a,
+.consultancy-redesign .process-link {
+  display: inline-block;
+  margin-top: .65rem;
+  padding: .4rem 0;
+  font-weight: 600;
+}
+
+/* A single factual project reference; no photo or promotional panel. */
+.consultancy-redesign .experience-strip {
+  padding: 1.35rem 0;
+  border-bottom: 1px solid #e8dcb7;
+  background: #f8f3e5;
+}
+.consultancy-redesign .experience-strip p {
+  padding-left: 1rem;
+  border-left: 3px solid var(--gold);
+  color: var(--ink);
+  font-size: clamp(1rem, 1.45vw, 1.12rem);
+  font-weight: 500;
+  line-height: 1.6;
+  max-width: 100%;
+}
+
+/* Compact directory instead of large country cards. */
+.consultancy-redesign .region-section { padding-block: clamp(2rem, 4vw, 3.3rem); }
+.consultancy-redesign .region-rows {
+  display: grid;
+  gap: 0;
+  list-style: none;
+  margin: 1.25rem 0 .75rem;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+.consultancy-redesign .region-rows li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: clamp(1.2rem, 4vw, 3rem);
+  row-gap: 0;
+  border-bottom: 1px solid var(--line);
+}
+.consultancy-redesign .region-rows a {
+  display: inline-flex;
+  align-items: center;
+  font-size: .95rem;
+  font-weight: 600;
+  color: var(--ink);
+  padding: .55rem .05rem;
+  min-height: 44px;
+  line-height: 1.5;
+}
+.consultancy-redesign .region-rows a:hover { color: var(--on-gold); }
+.consultancy-redesign .region-primary { background: #fcf9ef; padding-inline: .75rem; }
+.consultancy-redesign .region-primary a { color: var(--on-gold); gap: .8rem; }
+.consultancy-redesign .region-note { font-size: .88rem; margin-top: .85rem; }
+
+/* GCC responsibilities: actual column header semantics, readable at 320px. */
+.consultancy-redesign .responsibility-wrap {
+  margin-top: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--paper);
+}
+.consultancy-redesign .responsibility-table {
+  border-spacing: 0;
+  border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
+  font-size: clamp(.86rem, 1.25vw, .98rem);
+  line-height: 1.6;
+}
+.consultancy-redesign .responsibility-table th,
+.consultancy-redesign .responsibility-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: clamp(.65rem, 2vw, 1.3rem);
+  overflow-wrap: anywhere;
+}
+.consultancy-redesign .responsibility-table th {
+  background: #f6eed7;
+  color: var(--ink);
+  font-weight: 700;
+  width: 50%;
+}
+.consultancy-redesign .responsibility-table td { color: var(--muted); border-top: 1px solid var(--line); }
+.consultancy-redesign .responsibility-table tr > :first-child { border-right: 1px solid var(--line); }
+.consultancy-redesign .responsibility-table tbody tr:nth-child(even) { background: #fdfcf9; }
+
+.consultancy-redesign .market-notes {
+  display: grid;
+  gap: 0;
+  margin-top: 1rem;
+}
+.consultancy-redesign .market-notes article {
+  border-bottom: 1px solid var(--line);
+  padding: 1.05rem 0;
+}
+.consultancy-redesign .market-notes article:first-child { padding-top: .25rem; }
+.consultancy-redesign .market-notes h3 { margin-bottom: .35rem; }
+@media (min-width: 760px) {
+  .consultancy-redesign .market-notes article {
+    display: grid;
+    grid-template-columns: minmax(145px, 1fr) minmax(0, 3fr);
+    gap: clamp(1.2rem, 3vw, 3rem);
+    align-items: baseline;
+  }
+}
+
+/* Native FAQ disclosures: keyboard-accessible without scripting. */
+.consultancy-redesign .faq-list { max-width: 880px; gap: .65rem; }
+.consultancy-redesign .faq-list details { padding: 0; }
+.consultancy-redesign .faq-list summary {
+  padding: 1rem 1.2rem;
+  min-height: 48px;
+}
+.consultancy-redesign .faq-list details[open] summary { color: var(--on-gold); }
+.consultancy-redesign .faq-list details p { padding: 0 1.2rem 1.15rem; font-size: .95rem; }
+
+.consultancy-redesign .contact-layout { display: grid; gap: .85rem; align-items: center; }
+.consultancy-redesign .contact-layout h2 { margin-bottom: .7rem; }
+.consultancy-redesign .contact-layout .actions { margin-top: .35rem; }
+@media (min-width: 760px) {
+  .consultancy-redesign .contact-layout { grid-template-columns: minmax(0, 1fr) auto; gap: 2rem; }
+  .consultancy-redesign .contact-layout .actions { margin-top: 0; }
+}
+@media (max-width: 600px) {
+  .consultancy-redesign .intl-hero { padding-block: 2.5rem; }
+  .consultancy-redesign .primary { width: 100%; }
+  .consultancy-redesign .whatsapp-float { bottom: .75rem; right: .75rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .consultancy-redesign *, .consultancy-redesign *::before, .consultancy-redesign *::after { transition: none !important; animation: none !important; }
+}
